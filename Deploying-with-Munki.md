@@ -1,0 +1,1 @@
+Information on using the .pkg output of createOSXinstallPkg with Munki can be found on the [Munki wiki](https://github.com/munki/munki/wiki/Installing%20OS%20X).
